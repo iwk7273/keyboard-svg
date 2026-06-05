@@ -1,0 +1,776 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="594mm" height="264mm" viewBox="0 0 594 264" version="1.1">
+  <title>Keyboard Legend SVG - Cyber Condensed Set</title>
+  <desc>Selected keyboard legend library for custom keycaps. Main font is Bahnschrift with symbol fallbacks. Hide the guides layer before production output.</desc>
+  <style>
+    @font-face { font-family: "BahnschriftLocal"; src: local("Bahnschrift"); }
+    :root {
+      color: #111827;
+    }
+    .legend {
+      font-family: "BahnschriftLocal", "Bahnschrift", "Rajdhani", "Eurostile", "Segoe UI", sans-serif;
+      font-weight: 700;
+      text-anchor: middle;
+      dominant-baseline: central;
+      letter-spacing: 0;
+      fill: #111827;
+    }
+    .punctuation {
+      font-family: "BahnschriftLocal", "Bahnschrift", "Rajdhani", "Eurostile", "Segoe UI", sans-serif;
+      font-weight: 800;
+    }
+    .keyboard-symbol {
+      font-family: "Segoe UI Symbol", "BahnschriftLocal", "Bahnschrift", "Arial Unicode MS", sans-serif;
+      font-weight: 700;
+    }
+    .word {
+      font-stretch: condensed;
+    }
+    .jp {
+      font-family: "Yu Gothic", "Yu Gothic UI", "Meiryo", "Noto Sans JP", sans-serif;
+      font-weight: 700;
+    }
+    .sublegend {
+      fill: #0f172a;
+    }
+    .icon {
+      color: #111827;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 1.35;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+    .cell-guide,
+    .size-guide {
+      fill: none;
+      stroke: #21a7c8;
+      stroke-width: 0.18;
+      vector-effect: non-scaling-stroke;
+    }
+    .size-guide {
+      stroke-dasharray: 1 1.2;
+    }
+    .sheet-title {
+      font-family: "BahnschriftLocal", "Bahnschrift", "Segoe UI", sans-serif;
+      font-weight: 700;
+      letter-spacing: 0;
+      fill: #0f172a;
+    }
+    .sheet-note,
+    .section-title {
+      font-family: "BahnschriftLocal", "Bahnschrift", "Segoe UI", sans-serif;
+      font-weight: 600;
+      font-size: 4.2px;
+      letter-spacing: 0;
+      fill: #0e7490;
+    }
+    .sheet-note {
+      fill: #475569;
+    }
+  </style>
+
+  <g id="sheet-labels">
+    <text class="sheet-title" x="12" y="16" font-size="8">KEYBOARD LEGEND SVG / CYBER CONDENSED SET</text>
+    <text class="sheet-note" x="12" y="24" font-size="3.6">Text stays editable. For engraving, convert text to paths in Inkscape or Illustrator. Hide/delete #guides before production.</text>
+    <text class="section-title" x="12" y="34">ALPHABET / LATIN UPPERCASE</text>
+    <text class="section-title" x="12" y="64">ALPHABET / LATIN LOWERCASE</text>
+    <text class="section-title" x="12" y="94">PUNCTUATION / OPERATORS</text>
+    <text class="section-title" x="12" y="158">MODIFIERS / CORE KEYS</text>
+    <text class="section-title" x="12" y="205">ARROWS / KEYBOARD SYMBOLS</text>
+  </g>
+
+  <g id="guides">
+    <rect class="cell-guide" x="12" y="41" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="34" y="41" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="56" y="41" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="78" y="41" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="100" y="41" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="122" y="41" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="144" y="41" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="166" y="41" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="188" y="41" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="210" y="41" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="232" y="41" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="254" y="41" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="276" y="41" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="298" y="41" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="320" y="41" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="342" y="41" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="364" y="41" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="386" y="41" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="408" y="41" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="430" y="41" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="452" y="41" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="474" y="41" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="496" y="41" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="518" y="41" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="540" y="41" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="562" y="41" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="12" y="71" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="34" y="71" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="56" y="71" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="78" y="71" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="100" y="71" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="122" y="71" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="144" y="71" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="166" y="71" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="188" y="71" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="210" y="71" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="232" y="71" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="254" y="71" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="276" y="71" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="298" y="71" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="320" y="71" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="342" y="71" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="364" y="71" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="386" y="71" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="408" y="71" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="430" y="71" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="452" y="71" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="474" y="71" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="496" y="71" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="518" y="71" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="540" y="71" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="562" y="71" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="12" y="101" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="34" y="101" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="56" y="101" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="78" y="101" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="100" y="101" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="122" y="101" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="144" y="101" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="166" y="101" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="188" y="101" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="210" y="101" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="232" y="101" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="254" y="101" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="276" y="101" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="298" y="101" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="320" y="101" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="342" y="101" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="364" y="101" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="386" y="101" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="408" y="101" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="430" y="101" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="452" y="101" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="474" y="101" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="496" y="101" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="518" y="101" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="540" y="101" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="562" y="101" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="12" y="118" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="34" y="118" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="56" y="118" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="78" y="118" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="100" y="118" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="122" y="118" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="144" y="118" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="166" y="118" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="188" y="118" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="210" y="118" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="232" y="118" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="254" y="118" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="276" y="118" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="298" y="118" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="320" y="118" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="342" y="118" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="364" y="118" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="386" y="118" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="408" y="118" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="430" y="118" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="452" y="118" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="474" y="118" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="496" y="118" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="518" y="118" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="540" y="118" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="562" y="118" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="12" y="135" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="12" y="165" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="34" y="165" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="56" y="165" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="78" y="165" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="100" y="165" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="122" y="165" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="144" y="165" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="166" y="165" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="188" y="165" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="210" y="165" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="232" y="165" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="254" y="165" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="276" y="165" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="298" y="165" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="320" y="165" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="342" y="165" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="364" y="165" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="386" y="165" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="408" y="165" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="430" y="165" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="452" y="165" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="474" y="165" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="496" y="165" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="518" y="165" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="540" y="165" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="562" y="165" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="12" y="182" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="34" y="182" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="56" y="182" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="78" y="182" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="12" y="212" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="34" y="212" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="56" y="212" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="78" y="212" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="100" y="212" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="122" y="212" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="144" y="212" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="166" y="212" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="188" y="212" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="210" y="212" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="232" y="212" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="254" y="212" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="276" y="212" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="298" y="212" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="320" y="212" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="342" y="212" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="364" y="212" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="386" y="212" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="408" y="212" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="430" y="212" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="452" y="212" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="474" y="212" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="496" y="212" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="518" y="212" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="540" y="212" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="562" y="212" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="12" y="229" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="34" y="229" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="56" y="229" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="78" y="229" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="100" y="229" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="122" y="229" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="144" y="229" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="166" y="229" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="188" y="229" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="210" y="229" width="20" height="14" rx="1.4"/>
+    <rect class="cell-guide" x="232" y="229" width="20" height="14" rx="1.4"/>
+  </g>
+
+  <g id="legend-art">
+    <g id="alphabet-latin-uppercase-a-0" class="legend-group" data-label="A">
+    <text class="legend" x="22" y="48" font-size="6.2" transform="translate(22 48) scale(0.8 1) translate(-22 -48)">A</text>
+    </g>
+    <g id="alphabet-latin-uppercase-b-1" class="legend-group" data-label="B">
+    <text class="legend" x="44" y="48" font-size="6.2" transform="translate(44 48) scale(0.8 1) translate(-44 -48)">B</text>
+    </g>
+    <g id="alphabet-latin-uppercase-c-2" class="legend-group" data-label="C">
+    <text class="legend" x="66" y="48" font-size="6.2" transform="translate(66 48) scale(0.8 1) translate(-66 -48)">C</text>
+    </g>
+    <g id="alphabet-latin-uppercase-d-3" class="legend-group" data-label="D">
+    <text class="legend" x="88" y="48" font-size="6.2" transform="translate(88 48) scale(0.8 1) translate(-88 -48)">D</text>
+    </g>
+    <g id="alphabet-latin-uppercase-e-4" class="legend-group" data-label="E">
+    <text class="legend" x="110" y="48" font-size="6.2" transform="translate(110 48) scale(0.8 1) translate(-110 -48)">E</text>
+    </g>
+    <g id="alphabet-latin-uppercase-f-5" class="legend-group" data-label="F">
+    <text class="legend" x="132" y="48" font-size="6.2" transform="translate(132 48) scale(0.8 1) translate(-132 -48)">F</text>
+    </g>
+    <g id="alphabet-latin-uppercase-g-6" class="legend-group" data-label="G">
+    <text class="legend" x="154" y="48" font-size="6.2" transform="translate(154 48) scale(0.8 1) translate(-154 -48)">G</text>
+    </g>
+    <g id="alphabet-latin-uppercase-h-7" class="legend-group" data-label="H">
+    <text class="legend" x="176" y="48" font-size="6.2" transform="translate(176 48) scale(0.8 1) translate(-176 -48)">H</text>
+    </g>
+    <g id="alphabet-latin-uppercase-i-8" class="legend-group" data-label="I">
+    <text class="legend" x="198" y="48" font-size="6.2" transform="translate(198 48) scale(0.8 1) translate(-198 -48)">I</text>
+    </g>
+    <g id="alphabet-latin-uppercase-j-9" class="legend-group" data-label="J">
+    <text class="legend" x="220" y="48" font-size="6.2" transform="translate(220 48) scale(0.8 1) translate(-220 -48)">J</text>
+    </g>
+    <g id="alphabet-latin-uppercase-k-10" class="legend-group" data-label="K">
+    <text class="legend" x="242" y="48" font-size="6.2" transform="translate(242 48) scale(0.8 1) translate(-242 -48)">K</text>
+    </g>
+    <g id="alphabet-latin-uppercase-l-11" class="legend-group" data-label="L">
+    <text class="legend" x="264" y="48" font-size="6.2" transform="translate(264 48) scale(0.8 1) translate(-264 -48)">L</text>
+    </g>
+    <g id="alphabet-latin-uppercase-m-12" class="legend-group" data-label="M">
+    <text class="legend" x="286" y="48" font-size="6.2" transform="translate(286 48) scale(0.8 1) translate(-286 -48)">M</text>
+    </g>
+    <g id="alphabet-latin-uppercase-n-13" class="legend-group" data-label="N">
+    <text class="legend" x="308" y="48" font-size="6.2" transform="translate(308 48) scale(0.8 1) translate(-308 -48)">N</text>
+    </g>
+    <g id="alphabet-latin-uppercase-o-14" class="legend-group" data-label="O">
+    <text class="legend" x="330" y="48" font-size="6.2" transform="translate(330 48) scale(0.8 1) translate(-330 -48)">O</text>
+    </g>
+    <g id="alphabet-latin-uppercase-p-15" class="legend-group" data-label="P">
+    <text class="legend" x="352" y="48" font-size="6.2" transform="translate(352 48) scale(0.8 1) translate(-352 -48)">P</text>
+    </g>
+    <g id="alphabet-latin-uppercase-q-16" class="legend-group" data-label="Q">
+    <text class="legend" x="374" y="48" font-size="6.2" transform="translate(374 48) scale(0.8 1) translate(-374 -48)">Q</text>
+    </g>
+    <g id="alphabet-latin-uppercase-r-17" class="legend-group" data-label="R">
+    <text class="legend" x="396" y="48" font-size="6.2" transform="translate(396 48) scale(0.8 1) translate(-396 -48)">R</text>
+    </g>
+    <g id="alphabet-latin-uppercase-s-18" class="legend-group" data-label="S">
+    <text class="legend" x="418" y="48" font-size="6.2" transform="translate(418 48) scale(0.8 1) translate(-418 -48)">S</text>
+    </g>
+    <g id="alphabet-latin-uppercase-t-19" class="legend-group" data-label="T">
+    <text class="legend" x="440" y="48" font-size="6.2" transform="translate(440 48) scale(0.8 1) translate(-440 -48)">T</text>
+    </g>
+    <g id="alphabet-latin-uppercase-u-20" class="legend-group" data-label="U">
+    <text class="legend" x="462" y="48" font-size="6.2" transform="translate(462 48) scale(0.8 1) translate(-462 -48)">U</text>
+    </g>
+    <g id="alphabet-latin-uppercase-v-21" class="legend-group" data-label="V">
+    <text class="legend" x="484" y="48" font-size="6.2" transform="translate(484 48) scale(0.8 1) translate(-484 -48)">V</text>
+    </g>
+    <g id="alphabet-latin-uppercase-w-22" class="legend-group" data-label="W">
+    <text class="legend" x="506" y="48" font-size="6.2" transform="translate(506 48) scale(0.8 1) translate(-506 -48)">W</text>
+    </g>
+    <g id="alphabet-latin-uppercase-x-23" class="legend-group" data-label="X">
+    <text class="legend" x="528" y="48" font-size="6.2" transform="translate(528 48) scale(0.8 1) translate(-528 -48)">X</text>
+    </g>
+    <g id="alphabet-latin-uppercase-y-24" class="legend-group" data-label="Y">
+    <text class="legend" x="550" y="48" font-size="6.2" transform="translate(550 48) scale(0.8 1) translate(-550 -48)">Y</text>
+    </g>
+    <g id="alphabet-latin-uppercase-z-25" class="legend-group" data-label="Z">
+    <text class="legend" x="572" y="48" font-size="6.2" transform="translate(572 48) scale(0.8 1) translate(-572 -48)">Z</text>
+    </g>
+    <g id="alphabet-latin-lowercase-a-0" class="legend-group" data-label="a">
+    <text class="legend" x="22" y="78" font-size="6.2" transform="translate(22 78) scale(0.8 1) translate(-22 -78)">a</text>
+    </g>
+    <g id="alphabet-latin-lowercase-b-1" class="legend-group" data-label="b">
+    <text class="legend" x="44" y="78" font-size="6.2" transform="translate(44 78) scale(0.8 1) translate(-44 -78)">b</text>
+    </g>
+    <g id="alphabet-latin-lowercase-c-2" class="legend-group" data-label="c">
+    <text class="legend" x="66" y="78" font-size="6.2" transform="translate(66 78) scale(0.8 1) translate(-66 -78)">c</text>
+    </g>
+    <g id="alphabet-latin-lowercase-d-3" class="legend-group" data-label="d">
+    <text class="legend" x="88" y="78" font-size="6.2" transform="translate(88 78) scale(0.8 1) translate(-88 -78)">d</text>
+    </g>
+    <g id="alphabet-latin-lowercase-e-4" class="legend-group" data-label="e">
+    <text class="legend" x="110" y="78" font-size="6.2" transform="translate(110 78) scale(0.8 1) translate(-110 -78)">e</text>
+    </g>
+    <g id="alphabet-latin-lowercase-f-5" class="legend-group" data-label="f">
+    <text class="legend" x="132" y="78" font-size="6.2" transform="translate(132 78) scale(0.8 1) translate(-132 -78)">f</text>
+    </g>
+    <g id="alphabet-latin-lowercase-g-6" class="legend-group" data-label="g">
+    <text class="legend" x="154" y="78" font-size="6.2" transform="translate(154 78) scale(0.8 1) translate(-154 -78)">g</text>
+    </g>
+    <g id="alphabet-latin-lowercase-h-7" class="legend-group" data-label="h">
+    <text class="legend" x="176" y="78" font-size="6.2" transform="translate(176 78) scale(0.8 1) translate(-176 -78)">h</text>
+    </g>
+    <g id="alphabet-latin-lowercase-i-8" class="legend-group" data-label="i">
+    <text class="legend" x="198" y="78" font-size="6.2" transform="translate(198 78) scale(0.8 1) translate(-198 -78)">i</text>
+    </g>
+    <g id="alphabet-latin-lowercase-j-9" class="legend-group" data-label="j">
+    <text class="legend" x="220" y="78" font-size="6.2" transform="translate(220 78) scale(0.8 1) translate(-220 -78)">j</text>
+    </g>
+    <g id="alphabet-latin-lowercase-k-10" class="legend-group" data-label="k">
+    <text class="legend" x="242" y="78" font-size="6.2" transform="translate(242 78) scale(0.8 1) translate(-242 -78)">k</text>
+    </g>
+    <g id="alphabet-latin-lowercase-l-11" class="legend-group" data-label="l">
+    <text class="legend" x="264" y="78" font-size="6.2" transform="translate(264 78) scale(0.8 1) translate(-264 -78)">l</text>
+    </g>
+    <g id="alphabet-latin-lowercase-m-12" class="legend-group" data-label="m">
+    <text class="legend" x="286" y="78" font-size="6.2" transform="translate(286 78) scale(0.8 1) translate(-286 -78)">m</text>
+    </g>
+    <g id="alphabet-latin-lowercase-n-13" class="legend-group" data-label="n">
+    <text class="legend" x="308" y="78" font-size="6.2" transform="translate(308 78) scale(0.8 1) translate(-308 -78)">n</text>
+    </g>
+    <g id="alphabet-latin-lowercase-o-14" class="legend-group" data-label="o">
+    <text class="legend" x="330" y="78" font-size="6.2" transform="translate(330 78) scale(0.8 1) translate(-330 -78)">o</text>
+    </g>
+    <g id="alphabet-latin-lowercase-p-15" class="legend-group" data-label="p">
+    <text class="legend" x="352" y="78" font-size="6.2" transform="translate(352 78) scale(0.8 1) translate(-352 -78)">p</text>
+    </g>
+    <g id="alphabet-latin-lowercase-q-16" class="legend-group" data-label="q">
+    <text class="legend" x="374" y="78" font-size="6.2" transform="translate(374 78) scale(0.8 1) translate(-374 -78)">q</text>
+    </g>
+    <g id="alphabet-latin-lowercase-r-17" class="legend-group" data-label="r">
+    <text class="legend" x="396" y="78" font-size="6.2" transform="translate(396 78) scale(0.8 1) translate(-396 -78)">r</text>
+    </g>
+    <g id="alphabet-latin-lowercase-s-18" class="legend-group" data-label="s">
+    <text class="legend" x="418" y="78" font-size="6.2" transform="translate(418 78) scale(0.8 1) translate(-418 -78)">s</text>
+    </g>
+    <g id="alphabet-latin-lowercase-t-19" class="legend-group" data-label="t">
+    <text class="legend" x="440" y="78" font-size="6.2" transform="translate(440 78) scale(0.8 1) translate(-440 -78)">t</text>
+    </g>
+    <g id="alphabet-latin-lowercase-u-20" class="legend-group" data-label="u">
+    <text class="legend" x="462" y="78" font-size="6.2" transform="translate(462 78) scale(0.8 1) translate(-462 -78)">u</text>
+    </g>
+    <g id="alphabet-latin-lowercase-v-21" class="legend-group" data-label="v">
+    <text class="legend" x="484" y="78" font-size="6.2" transform="translate(484 78) scale(0.8 1) translate(-484 -78)">v</text>
+    </g>
+    <g id="alphabet-latin-lowercase-w-22" class="legend-group" data-label="w">
+    <text class="legend" x="506" y="78" font-size="6.2" transform="translate(506 78) scale(0.8 1) translate(-506 -78)">w</text>
+    </g>
+    <g id="alphabet-latin-lowercase-x-23" class="legend-group" data-label="x">
+    <text class="legend" x="528" y="78" font-size="6.2" transform="translate(528 78) scale(0.8 1) translate(-528 -78)">x</text>
+    </g>
+    <g id="alphabet-latin-lowercase-y-24" class="legend-group" data-label="y">
+    <text class="legend" x="550" y="78" font-size="6.2" transform="translate(550 78) scale(0.8 1) translate(-550 -78)">y</text>
+    </g>
+    <g id="alphabet-latin-lowercase-z-25" class="legend-group" data-label="z">
+    <text class="legend" x="572" y="78" font-size="6.2" transform="translate(572 78) scale(0.8 1) translate(-572 -78)">z</text>
+    </g>
+    <g id="punctuation-operators-60-0" class="legend-group" data-label="`">
+    <text class="legend punctuation" x="22" y="108" font-size="6.4">`</text>
+    </g>
+    <g id="punctuation-operators-7e-1" class="legend-group" data-label="~">
+    <text class="legend punctuation" x="44" y="108" font-size="6.4">~</text>
+    </g>
+    <g id="punctuation-operators-21-2" class="legend-group" data-label="!">
+    <text class="legend punctuation" x="66" y="108" font-size="6.4">!</text>
+    </g>
+    <g id="punctuation-operators-40-3" class="legend-group" data-label="@">
+    <text class="legend punctuation" x="88" y="108" font-size="6.4">@</text>
+    </g>
+    <g id="punctuation-operators-23-4" class="legend-group" data-label="#">
+    <text class="legend punctuation" x="110" y="108" font-size="6.4">#</text>
+    </g>
+    <g id="punctuation-operators-24-5" class="legend-group" data-label="$">
+    <text class="legend punctuation" x="132" y="108" font-size="6.4">$</text>
+    </g>
+    <g id="punctuation-operators-25-6" class="legend-group" data-label="%">
+    <text class="legend punctuation" x="154" y="108" font-size="6.4">%</text>
+    </g>
+    <g id="punctuation-operators-5e-7" class="legend-group" data-label="^">
+    <text class="legend punctuation" x="176" y="108" font-size="6.4">^</text>
+    </g>
+    <g id="punctuation-operators-26-8" class="legend-group" data-label="&amp;">
+    <text class="legend punctuation" x="198" y="108" font-size="6.4">&amp;</text>
+    </g>
+    <g id="punctuation-operators-2a-9" class="legend-group" data-label="*">
+    <text class="legend punctuation" x="220" y="108" font-size="6.4">*</text>
+    </g>
+    <g id="punctuation-operators-28-10" class="legend-group" data-label="(">
+    <text class="legend punctuation" x="242" y="108" font-size="6.4">(</text>
+    </g>
+    <g id="punctuation-operators-29-11" class="legend-group" data-label=")">
+    <text class="legend punctuation" x="264" y="108" font-size="6.4">)</text>
+    </g>
+    <g id="punctuation-operators-2d-12" class="legend-group" data-label="-">
+    <text class="legend punctuation" x="286" y="108" font-size="6.4">-</text>
+    </g>
+    <g id="punctuation-operators-5f-13" class="legend-group" data-label="_">
+    <text class="legend punctuation" x="308" y="108" font-size="6.4">_</text>
+    </g>
+    <g id="punctuation-operators-3d-14" class="legend-group" data-label="=">
+    <text class="legend punctuation" x="330" y="108" font-size="6.4">=</text>
+    </g>
+    <g id="punctuation-operators-2b-15" class="legend-group" data-label="+">
+    <text class="legend punctuation" x="352" y="108" font-size="6.4">+</text>
+    </g>
+    <g id="punctuation-operators-5b-16" class="legend-group" data-label="[">
+    <text class="legend punctuation" x="374" y="108" font-size="6.4">[</text>
+    </g>
+    <g id="punctuation-operators-5d-17" class="legend-group" data-label="]">
+    <text class="legend punctuation" x="396" y="108" font-size="6.4">]</text>
+    </g>
+    <g id="punctuation-operators-7b-18" class="legend-group" data-label="{">
+    <text class="legend punctuation" x="418" y="108" font-size="6.4">{</text>
+    </g>
+    <g id="punctuation-operators-7d-19" class="legend-group" data-label="}">
+    <text class="legend punctuation" x="440" y="108" font-size="6.4">}</text>
+    </g>
+    <g id="punctuation-operators-5c-20" class="legend-group" data-label="\">
+    <text class="legend punctuation" x="462" y="108" font-size="6.4">\</text>
+    </g>
+    <g id="punctuation-operators-7c-21" class="legend-group" data-label="|">
+    <text class="legend punctuation" x="484" y="108" font-size="6.4">|</text>
+    </g>
+    <g id="punctuation-operators-3b-22" class="legend-group" data-label=";">
+    <text class="legend punctuation" x="506" y="108" font-size="6.4">;</text>
+    </g>
+    <g id="punctuation-operators-3a-23" class="legend-group" data-label=":">
+    <text class="legend punctuation" x="528" y="108" font-size="6.4">:</text>
+    </g>
+    <g id="punctuation-operators-27-24" class="legend-group" data-label="&apos;">
+    <text class="legend punctuation" x="550" y="108" font-size="6.4">&apos;</text>
+    </g>
+    <g id="punctuation-operators-22-25" class="legend-group" data-label="&quot;">
+    <text class="legend punctuation" x="572" y="108" font-size="6.4">&quot;</text>
+    </g>
+    <g id="punctuation-operators-2c-26" class="legend-group" data-label=",">
+    <text class="legend punctuation" x="22" y="125" font-size="6.4">,</text>
+    </g>
+    <g id="punctuation-operators-3c-27" class="legend-group" data-label="&lt;">
+    <text class="legend punctuation" x="44" y="125" font-size="6.4">&lt;</text>
+    </g>
+    <g id="punctuation-operators-2e-28" class="legend-group" data-label=".">
+    <text class="legend punctuation" x="66" y="125" font-size="6.4">.</text>
+    </g>
+    <g id="punctuation-operators-3e-29" class="legend-group" data-label="&gt;">
+    <text class="legend punctuation" x="88" y="125" font-size="6.4">&gt;</text>
+    </g>
+    <g id="punctuation-operators-2f-30" class="legend-group" data-label="/">
+    <text class="legend punctuation" x="110" y="125" font-size="6.4">/</text>
+    </g>
+    <g id="punctuation-operators-3f-31" class="legend-group" data-label="?">
+    <text class="legend punctuation" x="132" y="125" font-size="6.4">?</text>
+    </g>
+    <g id="punctuation-operators-2e-32" class="legend-group" data-label=".">
+    <text class="legend punctuation" x="154" y="125" font-size="6.4">.</text>
+    </g>
+    <g id="punctuation-operators-2e-33" class="legend-group" data-label=".">
+    <text class="legend punctuation" x="176" y="125" font-size="6.4">.</text>
+    </g>
+    <g id="punctuation-operators-2c-34" class="legend-group" data-label=",">
+    <text class="legend punctuation" x="198" y="125" font-size="6.4">,</text>
+    </g>
+    <g id="punctuation-operators-3a-35" class="legend-group" data-label=":">
+    <text class="legend punctuation" x="220" y="125" font-size="6.4">:</text>
+    </g>
+    <g id="punctuation-operators-3b-36" class="legend-group" data-label=";">
+    <text class="legend punctuation" x="242" y="125" font-size="6.4">;</text>
+    </g>
+    <g id="punctuation-operators-2b-37" class="legend-group" data-label="+">
+    <text class="legend punctuation" x="264" y="125" font-size="6.4">+</text>
+    </g>
+    <g id="punctuation-operators-2d-38" class="legend-group" data-label="-">
+    <text class="legend punctuation" x="286" y="125" font-size="6.4">-</text>
+    </g>
+    <g id="punctuation-operators-d7-39" class="legend-group" data-label="×">
+    <text class="legend punctuation" x="308" y="125" font-size="6.4">×</text>
+    </g>
+    <g id="punctuation-operators-f7-40" class="legend-group" data-label="÷">
+    <text class="legend punctuation" x="330" y="125" font-size="6.4">÷</text>
+    </g>
+    <g id="punctuation-operators-3d-41" class="legend-group" data-label="=">
+    <text class="legend punctuation" x="352" y="125" font-size="6.4">=</text>
+    </g>
+    <g id="punctuation-operators-2260-42" class="legend-group" data-label="≠">
+    <text class="legend punctuation" x="374" y="125" font-size="6.4">≠</text>
+    </g>
+    <g id="punctuation-operators-2248-43" class="legend-group" data-label="≈">
+    <text class="legend punctuation" x="396" y="125" font-size="6.4">≈</text>
+    </g>
+    <g id="punctuation-operators-3c-44" class="legend-group" data-label="&lt;">
+    <text class="legend punctuation" x="418" y="125" font-size="6.4">&lt;</text>
+    </g>
+    <g id="punctuation-operators-3e-45" class="legend-group" data-label="&gt;">
+    <text class="legend punctuation" x="440" y="125" font-size="6.4">&gt;</text>
+    </g>
+    <g id="punctuation-operators-2264-46" class="legend-group" data-label="≤">
+    <text class="legend punctuation" x="462" y="125" font-size="6.4">≤</text>
+    </g>
+    <g id="punctuation-operators-2265-47" class="legend-group" data-label="≥">
+    <text class="legend punctuation" x="484" y="125" font-size="6.4">≥</text>
+    </g>
+    <g id="punctuation-operators-b1-48" class="legend-group" data-label="±">
+    <text class="legend punctuation" x="506" y="125" font-size="6.4">±</text>
+    </g>
+    <g id="punctuation-operators-221e-49" class="legend-group" data-label="∞">
+    <text class="legend punctuation" x="528" y="125" font-size="6.4">∞</text>
+    </g>
+    <g id="punctuation-operators-25-50" class="legend-group" data-label="%">
+    <text class="legend punctuation" x="550" y="125" font-size="6.4">%</text>
+    </g>
+    <g id="punctuation-operators-a7-51" class="legend-group" data-label="§">
+    <text class="legend punctuation" x="572" y="125" font-size="6.4">§</text>
+    </g>
+    <g id="punctuation-operators-b6-52" class="legend-group" data-label="¶">
+    <text class="legend punctuation" x="22" y="142" font-size="6.4">¶</text>
+    </g>
+    <g id="modifiers-core-keys-esc-0" class="legend-group" data-label="Esc">
+    <text class="legend word" x="22" y="172" font-size="5.2">Esc</text>
+    </g>
+    <g id="modifiers-core-keys-tab-1" class="legend-group" data-label="Tab">
+    <text class="legend word" x="44" y="172" font-size="5.2">Tab</text>
+    </g>
+    <g id="modifiers-core-keys-caps-2" class="legend-group" data-label="Caps">
+    <text class="legend word" x="66" y="172" font-size="5.2">Caps</text>
+    </g>
+    <g id="modifiers-core-keys-shift-3" class="legend-group" data-label="Shift">
+    <text class="legend word" x="88" y="172" font-size="4.2">Shift</text>
+    </g>
+    <g id="modifiers-core-keys-ctrl-4" class="legend-group" data-label="Ctrl">
+    <text class="legend word" x="110" y="172" font-size="5.2">Ctrl</text>
+    </g>
+    <g id="modifiers-core-keys-alt-5" class="legend-group" data-label="Alt">
+    <text class="legend word" x="132" y="172" font-size="5.2">Alt</text>
+    </g>
+    <g id="modifiers-core-keys-altgr-6" class="legend-group" data-label="AltGr">
+    <text class="legend word" x="154" y="172" font-size="4.2">AltGr</text>
+    </g>
+    <g id="modifiers-core-keys-fn-7" class="legend-group" data-label="Fn">
+    <text class="legend word" x="176" y="172" font-size="6.2">Fn</text>
+    </g>
+    <g id="modifiers-core-keys-super-8" class="legend-group" data-label="Super">
+    <text class="legend word" x="198" y="172" font-size="4.2">Super</text>
+    </g>
+    <g id="modifiers-core-keys-win-9" class="legend-group" data-label="Win">
+    <text class="legend word" x="220" y="172" font-size="5.2">Win</text>
+    </g>
+    <g id="modifiers-core-keys-cmd-10" class="legend-group" data-label="Cmd">
+    <text class="legend word" x="242" y="172" font-size="5.2">Cmd</text>
+    </g>
+    <g id="modifiers-core-keys-opt-11" class="legend-group" data-label="Opt">
+    <text class="legend word" x="264" y="172" font-size="5.2">Opt</text>
+    </g>
+    <g id="modifiers-core-keys-meta-12" class="legend-group" data-label="Meta">
+    <text class="legend word" x="286" y="172" font-size="5.2">Meta</text>
+    </g>
+    <g id="modifiers-core-keys-menu-13" class="legend-group" data-label="Menu">
+    <text class="legend word" x="308" y="172" font-size="5.2">Menu</text>
+    </g>
+    <g id="modifiers-core-keys-enter-14" class="legend-group" data-label="Enter">
+    <text class="legend word" x="330" y="172" font-size="4.2">Enter</text>
+    </g>
+    <g id="modifiers-core-keys-return-15" class="legend-group" data-label="Return">
+    <text class="legend word" x="352" y="172" font-size="4.2">Return</text>
+    </g>
+    <g id="modifiers-core-keys-bksp-16" class="legend-group" data-label="Bksp">
+    <text class="legend word" x="374" y="172" font-size="5.2">Bksp</text>
+    </g>
+    <g id="modifiers-core-keys-backspace-17" class="legend-group" data-label="Backspace">
+    <text class="legend word" x="396" y="172" font-size="3">Backspace</text>
+    </g>
+    <g id="modifiers-core-keys-del-18" class="legend-group" data-label="Del">
+    <text class="legend word" x="418" y="172" font-size="5.2">Del</text>
+    </g>
+    <g id="modifiers-core-keys-delete-19" class="legend-group" data-label="Delete">
+    <text class="legend word" x="440" y="172" font-size="4.2">Delete</text>
+    </g>
+    <g id="modifiers-core-keys-ins-20" class="legend-group" data-label="Ins">
+    <text class="legend word" x="462" y="172" font-size="5.2">Ins</text>
+    </g>
+    <g id="modifiers-core-keys-insert-21" class="legend-group" data-label="Insert">
+    <text class="legend word" x="484" y="172" font-size="4.2">Insert</text>
+    </g>
+    <g id="modifiers-core-keys-space-22" class="legend-group" data-label="Space">
+    <text class="legend word" x="506" y="172" font-size="4.2">Space</text>
+    </g>
+    <g id="modifiers-core-keys-layer-23" class="legend-group" data-label="Layer">
+    <text class="legend word" x="528" y="172" font-size="4.2">Layer</text>
+    </g>
+    <g id="modifiers-core-keys-lower-24" class="legend-group" data-label="Lower">
+    <text class="legend word" x="550" y="172" font-size="4.2">Lower</text>
+    </g>
+    <g id="modifiers-core-keys-raise-25" class="legend-group" data-label="Raise">
+    <text class="legend word" x="572" y="172" font-size="4.2">Raise</text>
+    </g>
+    <g id="modifiers-core-keys-adjust-26" class="legend-group" data-label="Adjust">
+    <text class="legend word" x="22" y="189" font-size="4.2">Adjust</text>
+    </g>
+    <g id="modifiers-core-keys-reset-27" class="legend-group" data-label="Reset">
+    <text class="legend word" x="44" y="189" font-size="4.2">Reset</text>
+    </g>
+    <g id="modifiers-core-keys-boot-28" class="legend-group" data-label="Boot">
+    <text class="legend word" x="66" y="189" font-size="5.2">Boot</text>
+    </g>
+    <g id="modifiers-core-keys-macro-29" class="legend-group" data-label="Macro">
+    <text class="legend word" x="88" y="189" font-size="4.2">Macro</text>
+    </g>
+    <g id="arrows-keyboard-symbols-2190-0" class="legend-group" data-label="←">
+    <text class="legend keyboard-symbol" x="22" y="219" font-size="6.1">←</text>
+    </g>
+    <g id="arrows-keyboard-symbols-2192-1" class="legend-group" data-label="→">
+    <text class="legend keyboard-symbol" x="44" y="219" font-size="6.1">→</text>
+    </g>
+    <g id="arrows-keyboard-symbols-2191-2" class="legend-group" data-label="↑">
+    <text class="legend keyboard-symbol" x="66" y="219" font-size="6.1">↑</text>
+    </g>
+    <g id="arrows-keyboard-symbols-2193-3" class="legend-group" data-label="↓">
+    <text class="legend keyboard-symbol" x="88" y="219" font-size="6.1">↓</text>
+    </g>
+    <g id="arrows-keyboard-symbols-2196-4" class="legend-group" data-label="↖">
+    <text class="legend keyboard-symbol" x="110" y="219" font-size="6.1">↖</text>
+    </g>
+    <g id="arrows-keyboard-symbols-2197-5" class="legend-group" data-label="↗">
+    <text class="legend keyboard-symbol" x="132" y="219" font-size="6.1">↗</text>
+    </g>
+    <g id="arrows-keyboard-symbols-2198-6" class="legend-group" data-label="↘">
+    <text class="legend keyboard-symbol" x="154" y="219" font-size="6.1">↘</text>
+    </g>
+    <g id="arrows-keyboard-symbols-2199-7" class="legend-group" data-label="↙">
+    <text class="legend keyboard-symbol" x="176" y="219" font-size="6.1">↙</text>
+    </g>
+    <g id="arrows-keyboard-symbols-21d0-8" class="legend-group" data-label="⇐">
+    <text class="legend keyboard-symbol" x="198" y="219" font-size="6.1">⇐</text>
+    </g>
+    <g id="arrows-keyboard-symbols-21d2-9" class="legend-group" data-label="⇒">
+    <text class="legend keyboard-symbol" x="220" y="219" font-size="6.1">⇒</text>
+    </g>
+    <g id="arrows-keyboard-symbols-21d1-10" class="legend-group" data-label="⇑">
+    <text class="legend keyboard-symbol" x="242" y="219" font-size="6.1">⇑</text>
+    </g>
+    <g id="arrows-keyboard-symbols-21d3-11" class="legend-group" data-label="⇓">
+    <text class="legend keyboard-symbol" x="264" y="219" font-size="6.1">⇓</text>
+    </g>
+    <g id="arrows-keyboard-symbols-2194-12" class="legend-group" data-label="↔">
+    <text class="legend keyboard-symbol" x="286" y="219" font-size="6.1">↔</text>
+    </g>
+    <g id="arrows-keyboard-symbols-2195-13" class="legend-group" data-label="↕">
+    <text class="legend keyboard-symbol" x="308" y="219" font-size="6.1">↕</text>
+    </g>
+    <g id="arrows-keyboard-symbols-21e5-14" class="legend-group" data-label="⇥">
+    <text class="legend keyboard-symbol" x="330" y="219" font-size="6.1">⇥</text>
+    </g>
+    <g id="arrows-keyboard-symbols-21e4-15" class="legend-group" data-label="⇤">
+    <text class="legend keyboard-symbol" x="352" y="219" font-size="6.1">⇤</text>
+    </g>
+    <g id="arrows-keyboard-symbols-21e7-16" class="legend-group" data-label="⇧">
+    <text class="legend keyboard-symbol" x="374" y="219" font-size="6.1">⇧</text>
+    </g>
+    <g id="arrows-keyboard-symbols-21e9-17" class="legend-group" data-label="⇩">
+    <text class="legend keyboard-symbol" x="396" y="219" font-size="6.1">⇩</text>
+    </g>
+    <g id="arrows-keyboard-symbols-21ea-18" class="legend-group" data-label="⇪">
+    <text class="legend keyboard-symbol" x="418" y="219" font-size="6.1">⇪</text>
+    </g>
+    <g id="arrows-keyboard-symbols-238b-19" class="legend-group" data-label="⎋">
+    <text class="legend keyboard-symbol" x="440" y="219" font-size="6.1">⎋</text>
+    </g>
+    <g id="arrows-keyboard-symbols-23ce-20" class="legend-group" data-label="⏎">
+    <text class="legend keyboard-symbol" x="462" y="219" font-size="6.1">⏎</text>
+    </g>
+    <g id="arrows-keyboard-symbols-232b-21" class="legend-group" data-label="⌫">
+    <text class="legend keyboard-symbol" x="484" y="219" font-size="6.1">⌫</text>
+    </g>
+    <g id="arrows-keyboard-symbols-2326-22" class="legend-group" data-label="⌦">
+    <text class="legend keyboard-symbol" x="506" y="219" font-size="6.1">⌦</text>
+    </g>
+    <g id="arrows-keyboard-symbols-2318-23" class="legend-group" data-label="⌘">
+    <text class="legend keyboard-symbol" x="528" y="219" font-size="6.1">⌘</text>
+    </g>
+    <g id="arrows-keyboard-symbols-2325-24" class="legend-group" data-label="⌥">
+    <text class="legend keyboard-symbol" x="550" y="219" font-size="6.1">⌥</text>
+    </g>
+    <g id="arrows-keyboard-symbols-2303-25" class="legend-group" data-label="⌃">
+    <text class="legend keyboard-symbol" x="572" y="219" font-size="6.1">⌃</text>
+    </g>
+    <g id="arrows-keyboard-symbols-2304-26" class="legend-group" data-label="⌄">
+    <text class="legend keyboard-symbol" x="22" y="236" font-size="6.1">⌄</text>
+    </g>
+    <g id="arrows-keyboard-symbols-2423-27" class="legend-group" data-label="␣">
+    <text class="legend keyboard-symbol" x="44" y="236" font-size="6.1">␣</text>
+    </g>
+    <g id="arrows-keyboard-symbols-2425-28" class="legend-group" data-label="␥">
+    <text class="legend keyboard-symbol" x="66" y="236" font-size="6.1">␥</text>
+    </g>
+    <g id="arrows-keyboard-symbols-2302-29" class="legend-group" data-label="⌂">
+    <text class="legend keyboard-symbol" x="88" y="236" font-size="6.1">⌂</text>
+    </g>
+    <g id="arrows-keyboard-symbols-2315-30" class="legend-group" data-label="⌕">
+    <text class="legend keyboard-symbol" x="110" y="236" font-size="6.1">⌕</text>
+    </g>
+    <g id="arrows-keyboard-symbols-2316-31" class="legend-group" data-label="⌖">
+    <text class="legend keyboard-symbol" x="132" y="236" font-size="6.1">⌖</text>
+    </g>
+    <g id="arrows-keyboard-symbols-2317-32" class="legend-group" data-label="⌗">
+    <text class="legend keyboard-symbol" x="154" y="236" font-size="6.1">⌗</text>
+    </g>
+    <g id="arrows-keyboard-symbols-2301-33" class="legend-group" data-label="⌁">
+    <text class="legend keyboard-symbol" x="176" y="236" font-size="6.1">⌁</text>
+    </g>
+    <g id="arrows-keyboard-symbols-2399-34" class="legend-group" data-label="⎙">
+    <text class="legend keyboard-symbol" x="198" y="236" font-size="6.1">⎙</text>
+    </g>
+    <g id="arrows-keyboard-symbols-2380-35" class="legend-group" data-label="⎀">
+    <text class="legend keyboard-symbol" x="220" y="236" font-size="6.1">⎀</text>
+    </g>
+    <g id="arrows-keyboard-symbols-2384-36" class="legend-group" data-label="⎄">
+    <text class="legend keyboard-symbol" x="242" y="236" font-size="6.1">⎄</text>
+    </g>
+  </g>
+</svg>
